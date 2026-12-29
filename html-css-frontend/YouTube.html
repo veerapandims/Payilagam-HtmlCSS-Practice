@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/57bcea797d.js" crossorigin="anonymous"></script>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            /* border: 3px solid blue; */
+            height: 10vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+        }
+
+        main {
+            /* border: 3px solid red; */
+            height: 90vh;
+            display: grid;
+            grid-template-columns: 0.8fr 4fr;
+        }
+
+        nav {
+            /* border: 3px solid yellow; */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: scroll;
+        }
+
+        .ytcontent {
+            /* border: 3px solid greenyellow; */
+        }
+
+        header .search-box {
+            border: 3px solid rgb(142, 137, 137);
+            width: fit-content;
+            padding: 5px;
+            border-radius: 40px;
+        }
+
+        header .search-box input {
+            width: 30vw;
+            border: none;
+            outline: none;
+        }
+
+        header .create-button {
+            /* border: 3px gray solid; */
+            border-radius: 75px;
+            padding: 5px;
+        }
+
+        .create-button:hover {
+            background-color: gainsboro;
+            padding: 10px;
+        }
+
+        .microphone {
+            /* background-color: gainsboro; */
+            border-radius: 30px;
+            height: 3vh;
+        }
+
+        .bell {
+            height: 3vh;
+
+        }
+
+        .profileimg img {
+            /* border: 3px solid red; */
+            width: 50px;
+            border-radius: 30px;
+        }
+
+
+        ul {
+            /* border: 2px solid brown; */
+            list-style-type: none;
+            padding: 20px;
+        }
+
+        li {
+            /* border: 1px solid; */
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 25px;
+
+        }
+
+        li:hover {
+            background-color: gray;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .ytcontent {
+            /* border: 3px solid brown; */
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            padding: 30px;
+            height: 90vh;
+            overflow: scroll;
+            margin: 10px;
+        }
+        .ytcontent img{
+            width: 300px;
+        }
+        .ytcontent div{
+            margin-bottom: 35px;
+            
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2><i class="fa-brands fa-youtube" style="color: rgb(212, 28, 47);"></i>Premium</h2>
+
+        <div class="search-box">
+
+            <input type="text"> <span><i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i></span>
+            <i class="fa-solid fa-microphone" style="color: rgb(0, 0, 0);"></i>
+
+
+        </div>
+
+        <button><a href=""><i class="fa-solid fa-plus" style="color: rgb(0, 0, 0);"></i></a><span>Create</span></button>
+
+
+        <button>
+
+            <i class="fa-regular fa-bell" style="color: rgb(0, 0, 0);"></i>
+
+        </button>
+
+        <div class="profileimg"><img
+                src="https://yt3.ggpht.com/Iyl-CMbr7RmUoPFiPZojWXdQWmQo5NHVVl_bnQU_ndb3PVag45O_NEjZMPnnCSHnWP9w7k8NJA=s88-c-k-c0x00ffffff-no-rj"
+                alt="">
+
+
+        </div>
+    </header>
+    <main>
+        <nav>
+            <ul>
+
+                <li><i class="fa-solid fa-house" style="color: rgb(0, 0, 0);"></i> <a href="">Home</a></li>
+                <li><i class="fa-solid fa-film" style="color: rgb(0, 0, 0);"></i> <a href="">Shorts</a></li>
+                <li><i class="fa-solid fa-circle-user" style="color: rgb(0, 0, 0);"></i> <a href="">You</a></li>
+                <li><i class="fa-solid fa-clock-rotate-left" style="color: rgb(0, 0, 0);"></i> <a href="">History</a>
+                </li>
+                <li><i class="fa-solid fa-circle-play" style="color: rgb(0, 0, 0);"></i> <a href="">PlayList</a></li>
+                <li><i class="fa-solid fa-binoculars" style="color: rgb(0, 0, 0);"></i> <a href="">Watch Later</a></li>
+                <li><i class="fa-brands fa-stripe-s" style="color: rgb(0, 0, 0);"></i> <a href="">subscription</a></li>
+                <li><i class="fa-solid fa-music" style="color: rgb(0, 0, 0);"></i> <a href="">YouTube Music</a></li>
+                <li><i class="fa-solid fa-children" style="color: rgb(0, 0, 0);"></i> <a href="">YouTube Kids</a></li>
+                <li><i class="fa-solid fa-flask" style="color: rgb(0, 0, 0);"></i> <a href="">YouTube Lab</a>s</li>
+                <li><i class="fa-solid fa-tv" style="color: rgb(0, 0, 0);"></i> <a href="">Movie&TV</a></li>
+                <li><i class="fa-brands fa-spotify" style="color: rgb(0, 0, 0);"></i> <a href="">Music</a></li>
+                <li><i class="fa-brands fa-deezer" style="color: rgb(0, 0, 0);"></i> <a href="">Live</a></li>
+                <li><i class="fa-brands fa-itch-io" style="color: rgb(0, 0, 0);"></i> <a href="">Gaming</a></li>
+                <li><i class="fa-solid fa-podcast" style="color: rgb(0, 0, 0);"></i> <a href="">Podcast</a></li>
+                <li><i class="fa-solid fa-user-shield" style="color: rgb(0, 0, 0);"></i><a href="">Membership</a></li>
+
+
+            </ul>
+        </nav>
+        <div class="ytcontent">
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+            <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+             <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+             <div class="img"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqsGUOgdOxyd2fGTegqMgi6iKVAllHNu5rcILfZVpNg&s=10"
+                    alt="">
+                <p>Dora the Explorer is an interactive bilingual preschool animated series—and broader media franchise
+                </p>
+            </div>
+
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+image: alpine:latest
+
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp *.html public/
+    - cp -r *.css public/
+    - cp -r *.js public/ 2>/dev/null || true
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
